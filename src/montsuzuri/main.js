@@ -792,6 +792,9 @@
   }
 
   function randomizeCrest() {
+    if (dom.stageHint) {
+      dom.stageHint.classList.add('is-faded');
+    }
     if (kamonEngine && typeof kamonEngine.randomCrest === 'function') {
       const next = kamonEngine.randomCrest();
       const prevTheme = state.params.theme;

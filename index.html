@@ -185,32 +185,35 @@
           <svg id="kamon-svg" class="kamon-svg" viewBox="-120 -120 240 240" role="img" aria-label="生成された家紋"></svg>
         </main>
 
-        <!-- Subtle Drag Hint Pill -->
+        <!-- Subtle Action Hint Pill -->
         <div id="stage-hint" class="stage-hint" role="note">
           <span class="hint-dot" aria-hidden="true"></span>
-          <span>画面をなぞると背面の流体・墨・炎が揺らぎます</span>
+          <span>「一紋を授かる」（または R キー）で新たな紋を紡ぐ ・ 画面をなぞると流体が揺らぎます</span>
         </div>
 
         <!-- Bottom-Center Floating Dock -->
         <nav class="floating-dock" aria-label="クイック操作">
           <button id="btn-random" type="button" class="dock-btn dock-btn-primary" title="無作為に新たな一紋を授かる (R)">
-            <span class="dock-icon" aria-hidden="true">🎲 </span><span>一紋を授かる</span>
+            <span class="dock-icon" aria-hidden="true">🎲</span><span>一紋を授かる</span><kbd class="dock-kbd" aria-hidden="true">R</kbd>
           </button>
-          <button id="btn-burst" type="button" class="dock-btn" title="家紋を中心に流体と粒子を弾けさせる (Space)">
-            <span class="dock-icon" aria-hidden="true">✨ </span><span>流体バースト</span>
-          </button>
-          <button id="btn-guides" type="button" class="dock-btn" aria-pressed="false" title="幾何学作図線を表示・非表示 (G)">
-            <span>📐 作図線</span>
-          </button>
-          <button id="btn-audio" type="button" class="dock-btn" aria-pressed="false" title="和音の環境音・筆音を切り替える (M)">
-            <span>🔇 和音</span>
-          </button>
-          <button id="btn-zen" type="button" class="dock-btn" aria-pressed="false" title="パネルを閉じて純粋に鑑賞する (Z / Esc)">
-            <span>👁 鑑賞モード</span>
-          </button>
-          <button id="btn-save-gallery" type="button" class="dock-btn dock-btn-accent" title="現在の紋を紋帳に収める (S)">
-            <span>🔖 紋帳に収める</span>
-          </button>
+          <span class="dock-divider" aria-hidden="true"></span>
+          <div class="dock-secondary-group">
+            <button id="btn-burst" type="button" class="dock-btn" title="家紋を中心に流体と粒子を弾けさせる (Space)">
+              <span class="dock-icon" aria-hidden="true">✨ </span><span>流体バースト</span>
+            </button>
+            <button id="btn-guides" type="button" class="dock-btn" aria-pressed="false" title="幾何学作図線を表示・非表示 (G)">
+              <span>📐 作図線</span>
+            </button>
+            <button id="btn-audio" type="button" class="dock-btn" aria-pressed="false" title="和音の環境音・筆音を切り替える (M)">
+              <span>🔇 和音</span>
+            </button>
+            <button id="btn-zen" type="button" class="dock-btn" aria-pressed="false" title="パネルを閉じて純粋に鑑賞する (Z / Esc)">
+              <span>👁 鑑賞モード</span>
+            </button>
+            <button id="btn-save-gallery" type="button" class="dock-btn dock-btn-accent" title="現在の紋を紋帳に収める (S)">
+              <span>🔖 紋帳に収める</span>
+            </button>
+          </div>
         </nav>
       </div>
 
