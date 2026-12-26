@@ -1,7 +1,7 @@
 {
   "name": "紋綴 — MONTSUZURI",
   "short_name": "紋綴",
-  "description": "名前や言霊から世界にひとつのオリジナル家紋を創るデジタル家紋アトリエ",
+  "description": "伝統紋様と流体表現を楽しむ、無料・登録不要の家紋生成ツール",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a090e",
